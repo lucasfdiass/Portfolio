@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio — Lucas Dias</title>
+  <meta name="description" content="Portfólio de Lucas Dias — Profissional de TI em transição para Desenvolvimento. Projetos, cursos, certificações e contatos." />
+  <meta name="author" content="Lucas Dias" />
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Portfólio — Lucas Dias" />
+  <meta property="og:description" content="Projetos, cursos e contato." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://seu-dominio.exemplo/" />
+  <meta property="og:image" content="/images/cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Lucas Dias",
+    "jobTitle": "Desenvolvedor (em transição)",
+    "email": "mailto:lcs.ggwp@gmail.com",
+    "url": "https://seu-dominio.exemplo/",
+    "sameAs": [
+      "https://github.com/lucasfdiass",
+      "https://www.linkedin.com/in/lucas-f-dias"
+    ]
+  }
+  </script>
+</head>
+<body data-theme="dark">
+  <!-- 🔥 Canvas de fundo interativo (somente Partículas) -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <nav class="navbar" aria-label="Navegação principal">
+      <div class="left">
+        <a class="brand" href="#inicio" aria-label="Início">LD</a>
+      </div>
+
+      <div class="center controls">
+        <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Alternar tema claro/escuro">
+          <span class="icon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+
+      <div class="right">
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="menu-list" aria-label="Abrir menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <ul id="menu-list" class="nav-list">
+          <li><a href="#inicio" class="nav-link">Início</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#projetos" class="nav-link">Projetos</a></li>
+          <li><a href="#cursos" class="nav-link">Cursos</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section id="inicio" class="section hero fade-slide" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title" class="magnetic-zone">
+          <span id="typing" aria-label="Olá, eu sou o Lucas"></span>
+          <noscript>Olá, eu sou o Lucas.</noscript>
+        </h1>
+        <p class="subtitle">Profissional de TI, formado em Análise e Desenvolvimento de Sistemas</p>
+        <div class="hero-cta">
+          <a class="btn primary ripple magnetic" href="#projetos">Ver projetos</a>
+          <a class="btn outline ripple magnetic" href="#contato">Falar comigo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section fade-slide" aria-labelledby="sobre-title">
+      <div class="container">
+        <h2 id="sobre-title">Sobre mim</h2>
+        <p>Profissional de Tecnologia da Informação com experiência em suporte técnico, manutenção de equipamentos e administração de sistemas corporativos. Atuo na instalação e configuração de programas como Windows, Apollo, Rubi, Secullum, Pacote Office, EDI e Witech; no monitoramento de ambientes via Zabbix, GLPI e Grafana; e na manutenção de microcomputadores e periféricos. Também realizo atendimento a usuários, controle de estações de trabalho e impressoras, além de gestão e acompanhamento de chamados nos sistemas LINX e GLPI. Possuo interesse em automação com Python e desenvolvimento web, buscando sempre aprimorar processos e contribuir para a eficiência do setor de TI.</p>
+      </div>
+    </section>
+
+    <section id="projetos" class="section fade-slide" aria-labelledby="projetos-title">
+      <div class="container">
+        <h2 id="projetos-title">Projetos</h2>
+        <ul class="grid projetos-list" role="list">
+          <li class="card projeto tilt">
+            <h3 class="card-title">Landing Page Cristo Redendor</h3>
+            <p class="card-desc">Landing Page do Cristo Redentor para turismo e localização.</p>
+            <p class="card-tech">JavaScript • HTML • CSS</p>
+            <div class="card-actions">
+              <a class="btn small ripple" href="https://github.com/lucasfdiass/cristo-redentor" target="_blank" rel="noopener noreferrer">Repositório</a>
+              <a class="btn small outline ripple" href="https://lucasfdiass.github.io/cristo-redentor/" target="_blank" rel="noopener noreferrer">Demo</a>
+            </div>
+          </li>
+          <li class="card projeto tilt">
+            <h3 class="card-title">Automação Zabbix Alerts</h3>
+            <p class="card-desc">Script que normaliza alertas e envia para Discord/Slack com enriquecimento de contexto.</p>
+            <p class="card-tech">Python • AsyncIO • Zabbix API</p>
+            <div class="card-actions">
+              <a class="btn small ripple" href="#" aria-disabled="true">Privado</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="cursos" class="section fade-slide" aria-labelledby="cursos-title">
+      <div class="container">
+        <h2 id="cursos-title">Cursos & Certificações</h2>
+        <ul class="grid cursos-list" role="list">
+          <li class="card curso tilt">
+            <h3 class="card-title">C# primeiros passos: Lógica de Programação e Algoritmos</h3>
+            <p class="card-desc">Fundamentos de lógica, algoritmos e primeiros programas em C#.</p>
+            <p class="card-tech">Udemy • Out/2023</p>
+            <div class="card-actions">
+              <a class="btn small outline ripple" href="#" aria-disabled="true">Certificado</a>
+            </div>
+          </li>
+          <li class="card curso tilt">
+            <h3 class="card-title">C# COMPLETO: POO + Projetos</h3>
+            <p class="card-desc">Orientação a Objetos, boas práticas e projetos práticos.</p>
+            <p class="card-tech">Udemy • Jan/2024</p>
+            <div class="card-actions">
+              <a class="btn small outline ripple" href="#" aria-disabled="true">Certificado</a>
+            </div>
+          </li>
+          <li class="card curso tilt">
+            <h3 class="card-title">Análise e Desenvolvimento de Sistemas</h3>
+            <p class="card-desc">Formação superior com foco em engenharia e práticas de desenvolvimento.</p>
+            <p class="card-tech">Faesa • Dez/2024</p>
+            <div class="card-actions">
+              <a class="btn small outline ripple" href="#" aria-disabled="true">Diploma</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contato" class="section fade-slide" aria-labelledby="contato-title">
+      <div class="container">
+        <h2 id="contato-title">Contatos</h2>
+        <p>Você pode me encontrar nos links abaixo:</p>
+        <div class="social-icons">
+          <a class="ripple" href="https://wa.me/5527998828084?text=Ol%C3%A1%20Lucas%2C%20vi%20seu%20portf%C3%B3lio!" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .04 5.37.04 12c0 2.11.55 4.17 1.6 6L0 24l6.17-1.6a11.94 11.94 0 0 0 5.85 1.56h.01c6.62 0 11.98-5.37 11.98-12 0-3.2-1.25-6.22-3.49-8.48Zm-8.5 19.02h-.01a10.3 10.3 0 0 1-5.25-1.44l-.38-.22-3.67.95.98-3.58-.25-.37A10.3 10.3 0 0 1 1.7 12C1.7 6.3 6.32 1.7 12.02 1.7c2.77 0 5.37 1.08 7.33 3.03a10.27 10.27 0 0 1 3.03 7.27c0 5.7-4.62 10.3-10.36 10.3Zm5.88-7.44c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.52-.16-.75.17-.22.32-.86 1.05-1.06 1.26-.2.22-.39.25-.72.1-.32-.16-1.35-.5-2.58-1.59a9.64 9.64 0 0 1-1.8-2.23c-.19-.32 0-.5.14-.66.14-.16.32-.41.48-.62.16-.2.21-.35.33-.59.11-.24.06-.44-.03-.6-.1-.16-.75-1.8-1.03-2.47-.27-.66-.55-.57-.75-.58h-.64c-.2 0-.53.08-.8.4-.27.32-1.05 1.03-1.05 2.52 0 1.5 1.08 2.95 1.23 3.16.16.21 2.12 3.35 5.14 4.7.72.31 1.28.5 1.72.64.72.22 1.37.19 1.88.11.57-.08 1.9-.78 2.17-1.54.27-.76.27-1.41.19-1.54-.08-.13-.3-.21-.62-.37Z"/>
+            </svg>
+            <span></span>
+          </a>
+          <a class="ripple" href="mailto:lcs.ggwp@gmail.com" title="Enviar e-mail">
+            <img src="images/e-mail.png" alt="Ícone de e-mail" width="20" height="20" loading="lazy" class="icon"/>
+            <span></span>
+          </a>
+          <a class="ripple" href="https://github.com/lucasfdiass" target="_blank" rel="noopener noreferrer" title="GitHub">
+            <img src="images/github.png" alt="Ícone do GitHub" width="20" height="20" loading="lazy" class="icon"/>
+            <span></span>
+          </a>
+          <a class="ripple" href="https://linkedin.com/in/lucas-f-dias" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+            <img src="images/linkedin.png" alt="Ícone do LinkedIn" width="20" height="20" loading="lazy" class="icon"/>
+            <span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Lucas Dias. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
